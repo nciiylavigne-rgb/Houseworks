@@ -1,0 +1,1981 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HOUSE CHORES – Let's Do Our Housework! (Grade 7 English)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #0D9488;
+      --primary-dark: #0F766E;
+      --primary-light: #CCFBF1;
+      --secondary: #F97316;
+      --secondary-light: #FFEDD5;
+      --accent: #3B82F6;
+      --accent-light: #DBEAFE;
+      --success: #16A34A;
+      --success-light: #DCFCE7;
+      --danger: #DC2626;
+      --danger-light: #FEE2E2;
+      --bg: #F0FDF4;
+      --card: #FFFFFF;
+      --text: #1E293B;
+      --muted: #64748B;
+      --border: #CBD5E1;
+      --radius: 18px;
+      --shadow: 0 6px 24px rgba(15, 23, 42, 0.07);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Nunito', sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding-bottom: 70px;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: 'Poppins', sans-serif;
+      color: var(--text);
+    }
+
+    /* Header & Navigation */
+    header {
+      background: linear-gradient(135deg, var(--primary) 0%, #0284C7 100%);
+      color: white;
+      padding: 14px 18px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 3px 14px rgba(0, 0, 0, 0.12);
+    }
+
+    .header-wrap {
+      max-width: 1140px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .brand-logo {
+      background: rgba(255, 255, 255, 0.2);
+      font-size: 26px;
+      padding: 6px 10px;
+      border-radius: 12px;
+    }
+
+    .brand h1 {
+      color: white;
+      font-size: 1.15rem;
+      line-height: 1.2;
+    }
+
+    .brand small {
+      display: block;
+      font-size: 0.78rem;
+      opacity: 0.92;
+    }
+
+    nav {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      max-width: 100%;
+      padding-bottom: 4px;
+    }
+
+    .nav-btn {
+      background: rgba(255, 255, 255, 0.16);
+      color: white;
+      border: none;
+      padding: 9px 13px;
+      border-radius: 10px;
+      font-family: 'Poppins', sans-serif;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+      min-height: 44px;
+      transition: all 0.2s;
+    }
+
+    .nav-btn:hover {
+      background: rgba(255, 255, 255, 0.3);
+    }
+
+    .nav-btn.active {
+      background: white;
+      color: var(--primary-dark);
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    }
+
+    /* Main Layout */
+    main {
+      max-width: 1140px;
+      margin: 22px auto;
+      padding: 0 16px;
+    }
+
+    .section {
+      display: none;
+      animation: fadeUp 0.3s ease;
+    }
+
+    .section.active {
+      display: block;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: var(--shadow);
+      border: 1px solid #E2E8F0;
+      margin-bottom: 20px;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 800;
+      background: var(--primary-light);
+      color: var(--primary-dark);
+      margin-bottom: 8px;
+    }
+
+    .badge-orange {
+      background: var(--secondary-light);
+      color: #C2410C;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 18px;
+      border-radius: 12px;
+      border: none;
+      font-family: 'Poppins', sans-serif;
+      font-size: 0.92rem;
+      font-weight: 600;
+      cursor: pointer;
+      min-height: 46px;
+      text-decoration: none;
+      transition: transform 0.15s, background 0.2s;
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: white;
+      box-shadow: 0 4px 12px rgba(13, 148, 136, 0.25);
+    }
+
+    .btn-primary:hover { background: var(--primary-dark); }
+
+    .btn-secondary {
+      background: var(--secondary);
+      color: white;
+    }
+
+    .btn-accent {
+      background: var(--accent);
+      color: white;
+    }
+
+    .btn-success {
+      background: var(--success);
+      color: white;
+    }
+
+    .btn-outline {
+      background: white;
+      color: var(--text);
+      border: 2px solid var(--border);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--primary);
+      color: var(--primary-dark);
+    }
+
+    .btn-sm {
+      padding: 8px 13px;
+      font-size: 0.84rem;
+      min-height: 40px;
+    }
+
+    /* Home Page */
+    .hero {
+      display: grid;
+      grid-template-columns: 1.25fr 1fr;
+      gap: 24px;
+      align-items: center;
+      background: linear-gradient(135deg, #CCFBF1 0%, #E0F2FE 100%);
+      border: 2px solid #99F6E4;
+    }
+
+    .hero h2 {
+      font-size: 1.9rem;
+      color: var(--primary-dark);
+      margin-bottom: 8px;
+    }
+
+    .info-pills {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
+      gap: 10px;
+      margin: 14px 0;
+    }
+
+    .info-pill {
+      background: white;
+      padding: 10px 14px;
+      border-radius: 12px;
+      border: 1px solid #99F6E4;
+    }
+
+    .info-pill small {
+      display: block;
+      font-size: 0.75rem;
+      color: var(--muted);
+    }
+
+    .info-pill strong {
+      font-size: 0.92rem;
+      color: var(--primary-dark);
+    }
+
+    .identity-box {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      background: white;
+      padding: 16px;
+      border-radius: 14px;
+      margin: 14px 0;
+    }
+
+    .form-group label {
+      display: block;
+      font-weight: 800;
+      font-size: 0.85rem;
+      margin-bottom: 4px;
+    }
+
+    .form-group input, .form-group select {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 10px;
+      border: 2px solid var(--border);
+      font-family: inherit;
+      font-size: 0.95rem;
+    }
+
+    .form-group input:focus, .form-group select:focus {
+      outline: none;
+      border-color: var(--primary);
+    }
+
+    .p5-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      margin-top: 12px;
+    }
+
+    .p5-item {
+      background: #F8FAFC;
+      border-left: 4px solid var(--secondary);
+      padding: 12px 14px;
+      border-radius: 10px;
+    }
+
+    /* Vocabulary Modes */
+    .mode-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 16px 0;
+    }
+
+    .vocab-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 16px;
+    }
+
+    .vocab-card {
+      background: white;
+      border: 2px solid #E2E8F0;
+      border-radius: 16px;
+      padding: 16px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.2s, border-color 0.2s;
+    }
+
+    .vocab-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--primary);
+    }
+
+    .svg-box {
+      width: 105px;
+      height: 105px;
+      margin: 0 auto 10px;
+      background: var(--primary-light);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 14px;
+    }
+
+    .vocab-title {
+      font-size: 1.2rem;
+      font-weight: 800;
+      color: var(--primary-dark);
+    }
+
+    .vocab-meaning {
+      background: var(--success-light);
+      color: #166534;
+      font-weight: 700;
+      padding: 6px 10px;
+      border-radius: 8px;
+      margin: 8px 0;
+      display: none;
+    }
+
+    .vocab-meaning.show {
+      display: block;
+    }
+
+    /* Flashcard & Guess Game */
+    .center-stage {
+      max-width: 480px;
+      margin: 16px auto;
+      text-align: center;
+    }
+
+    .flashcard {
+      background: linear-gradient(135deg, #FFFFFF 0%, #F0FDF4 100%);
+      border: 3px solid var(--primary);
+      border-radius: 22px;
+      padding: 32px 20px;
+      min-height: 310px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      box-shadow: 0 10px 24px rgba(13, 148, 136, 0.12);
+    }
+
+    .guess-options {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-top: 16px;
+    }
+
+    /* Grammar Corner */
+    .grammar-rules {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 14px;
+      margin: 16px 0;
+    }
+
+    .rule-card {
+      background: #F8FAFC;
+      border: 1px solid #CBD5E1;
+      border-radius: 14px;
+      padding: 16px;
+    }
+
+    .rule-card h4 {
+      color: var(--primary-dark);
+      margin-bottom: 6px;
+    }
+
+    .example-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 14px;
+      margin-top: 14px;
+    }
+
+    .example-item {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      background: white;
+      border: 2px solid #E2E8F0;
+      border-radius: 14px;
+      padding: 14px;
+    }
+
+    /* Practice Tabs */
+    .tab-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 16px 0;
+    }
+
+    .tab-btn {
+      padding: 10px 16px;
+      border-radius: 12px;
+      border: 2px solid var(--border);
+      background: white;
+      font-weight: 700;
+      cursor: pointer;
+      min-height: 44px;
+    }
+
+    .tab-btn.active {
+      background: var(--primary);
+      color: white;
+      border-color: var(--primary);
+    }
+
+    .practice-panel { display: none; }
+    .practice-panel.active { display: block; }
+
+    /* Matching */
+    .match-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+      margin-top: 14px;
+    }
+
+    .match-col {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .match-card {
+      padding: 12px 14px;
+      border: 2px solid var(--border);
+      border-radius: 12px;
+      background: white;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 700;
+      min-height: 58px;
+    }
+
+    .match-card.selected {
+      border-color: var(--accent);
+      background: var(--accent-light);
+    }
+
+    .match-card.matched {
+      border-color: var(--success);
+      background: var(--success-light);
+      color: #166534;
+      cursor: default;
+    }
+
+    .match-card.wrong {
+      border-color: var(--danger);
+      background: var(--danger-light);
+    }
+
+    /* Fill in the blanks */
+    .blank-item {
+      padding: 12px 0;
+      border-bottom: 1px solid #E2E8F0;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      font-size: 1.05rem;
+    }
+
+    .blank-select {
+      padding: 8px 12px;
+      border-radius: 8px;
+      border: 2px solid var(--primary);
+      font-weight: 700;
+      background: var(--primary-light);
+      color: var(--primary-dark);
+    }
+
+    /* Quiz */
+    .quiz-box {
+      background: #F8FAFC;
+      border: 1px solid #E2E8F0;
+      border-radius: 14px;
+      padding: 16px;
+      margin-bottom: 14px;
+    }
+
+    .quiz-opts {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    .quiz-opt {
+      padding: 12px 14px;
+      border: 2px solid var(--border);
+      border-radius: 10px;
+      background: white;
+      text-align: left;
+      font-weight: 600;
+      cursor: pointer;
+      min-height: 46px;
+    }
+
+    .quiz-opt.selected {
+      background: var(--primary);
+      color: white;
+      border-color: var(--primary);
+    }
+
+    /* Arrange Words */
+    .arrange-card {
+      background: #F8FAFC;
+      border: 1px solid #CBD5E1;
+      border-radius: 14px;
+      padding: 16px;
+      margin-bottom: 14px;
+    }
+
+    .answer-slot {
+      min-height: 48px;
+      background: white;
+      border: 2px dashed var(--primary);
+      border-radius: 10px;
+      padding: 8px 12px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      margin: 10px 0;
+    }
+
+    .word-bank {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .word-chip {
+      padding: 8px 14px;
+      background: var(--secondary-light);
+      border: 2px solid var(--secondary);
+      color: #9A3412;
+      border-radius: 10px;
+      font-weight: 800;
+      cursor: pointer;
+      min-height: 40px;
+    }
+
+    .word-chip.placed {
+      background: var(--primary);
+      border-color: var(--primary-dark);
+      color: white;
+    }
+
+    /* Real-Life & Speaking */
+    .situation-card {
+      background: #F8FAFC;
+      border: 2px solid #E2E8F0;
+      border-radius: 14px;
+      padding: 16px;
+      margin-bottom: 14px;
+    }
+
+    .situation-input-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    .situation-input-row input {
+      flex: 1;
+      min-width: 220px;
+      padding: 10px 14px;
+      border-radius: 10px;
+      border: 2px solid var(--border);
+      font-size: 1rem;
+    }
+
+    .dialogue-card {
+      background: white;
+      border: 2px solid #BAE6FD;
+      border-radius: 14px;
+      padding: 16px;
+      margin-bottom: 12px;
+    }
+
+    .role-a {
+      color: #0369A1;
+      font-weight: 800;
+    }
+
+    .role-b {
+      color: #15803D;
+      font-weight: 800;
+    }
+
+    /* Feedback Banner */
+    .feedback {
+      margin-top: 10px;
+      padding: 10px 14px;
+      border-radius: 10px;
+      font-weight: 700;
+      display: none;
+    }
+
+    .feedback.ok {
+      display: block;
+      background: var(--success-light);
+      color: #166534;
+    }
+
+    .feedback.err {
+      display: block;
+      background: var(--danger-light);
+      color: #991B1B;
+    }
+
+    /* Final Project */
+    textarea.project-area {
+      width: 100%;
+      min-height: 185px;
+      padding: 16px;
+      border-radius: 14px;
+      border: 2px solid var(--border);
+      font-family: inherit;
+      font-size: 1.05rem;
+      margin: 12px 0;
+      resize: vertical;
+    }
+
+    textarea.project-area:focus {
+      outline: none;
+      border-color: var(--primary);
+    }
+
+    .check-report {
+      background: #F8FAFC;
+      border: 2px solid #CBD5E1;
+      border-radius: 14px;
+      padding: 16px;
+      margin-top: 14px;
+    }
+
+    /* Results & Google Workspace */
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 14px;
+      margin: 16px 0;
+    }
+
+    .stat-box {
+      background: var(--primary-light);
+      padding: 18px;
+      border-radius: 14px;
+      text-align: center;
+    }
+
+    .stat-box h3 {
+      font-size: 1.8rem;
+      color: var(--primary-dark);
+    }
+
+    .gworkspace-panel {
+      background: #EFF6FF;
+      border: 2px solid #BFDBFE;
+      border-radius: 16px;
+      padding: 20px;
+      margin-top: 20px;
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #0F172A;
+      color: white;
+      padding: 12px 18px;
+      border-radius: 12px;
+      font-weight: 700;
+      z-index: 999;
+      display: none;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    }
+
+    @media (max-width: 768px) {
+      .hero, .identity-box, .match-grid, .guess-options {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="header-wrap">
+      <div class="brand">
+        <div class="brand-logo">🧹</div>
+        <div>
+          <h1>HOUSE CHORES</h1>
+          <small>Let's Do Our Housework! • Grade 7 English</small>
+        </div>
+      </div>
+      <nav id="topNav">
+        <button class="nav-btn active" onclick="goPage('home')">🏠 Home</button>
+        <button class="nav-btn" onclick="goPage('learn')">📚 Vocabulary</button>
+        <button class="nav-btn" onclick="goPage('grammar')">📘 Grammar</button>
+        <button class="nav-btn" onclick="goPage('practice')">🎮 Practice</button>
+        <button class="nav-btn" onclick="goPage('situation')">💬 Real-Life & Speaking</button>
+        <button class="nav-btn" onclick="goPage('project')">✍️ Final Project</button>
+        <button class="nav-btn" onclick="goPage('result')">🏆 Result</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- A. HOME PAGE -->
+    <section id="home" class="section active">
+      <div class="card hero">
+        <div>
+          <span class="badge">Interactive English Learning • Kurikulum Merdeka</span>
+          <h2>HOUSE CHORES – LET'S DO OUR HOUSEWORK!</h2>
+          <p>Selamat datang! Mari belajar kosakata pekerjaan rumah tangga dan cara membuat kalimat perintah (<em>Imperative Sentences</em>) dalam Bahasa Inggris dengan cara yang seru.</p>
+
+          <div class="info-pills">
+            <div class="info-pill">
+              <small>Mata Pelajaran</small>
+              <strong>Bahasa Inggris</strong>
+            </div>
+            <div class="info-pill">
+              <small>Jenjang / Kelas</small>
+              <strong>SMP / Kelas 7</strong>
+            </div>
+            <div class="info-pill">
+              <small>Topik Utama</small>
+              <strong>House Chores & Imperatives</strong>
+            </div>
+          </div>
+
+          <div class="identity-box">
+            <div class="form-group">
+              <label for="inpName">Nama Peserta Didik *</label>
+              <input type="text" id="inpName" placeholder="Tulis nama lengkapmu..." oninput="saveIdentity()" />
+            </div>
+            <div class="form-group">
+              <label for="inpClass">Kelas *</label>
+              <select id="inpClass" onchange="saveIdentity()">
+                <option value="">-- Pilih Kelas --</option>
+                <option value="7A">Kelas 7A</option>
+                <option value="7B">Kelas 7B</option>
+                <option value="7C">Kelas 7C</option>
+                <option value="7D">Kelas 7D</option>
+                <option value="7E">Kelas 7E</option>
+              </select>
+            </div>
+          </div>
+
+          <button class="btn btn-primary" onclick="handleStartLearning()">🚀 Start Learning</button>
+        </div>
+
+        <div style="text-align: center;">
+          <!-- Ilustrasi SVG Keluarga Membersihkan Rumah -->
+          <svg viewBox="0 0 420 310" width="100%" style="max-width: 390px; background: white; border-radius: 16px; padding: 12px; box-shadow: 0 6px 18px rgba(0,0,0,0.06);">
+            <!-- Latar Rumah -->
+            <polygon points="210,18 30,115 390,115" fill="#F97316"/>
+            <rect x="45" y="115" width="330" height="175" rx="8" fill="#FEF3C7" stroke="#F59E0B" stroke-width="3"/>
+            <rect x="45" y="240" width="330" height="50" fill="#A7F3D0"/>
+            <!-- Jendela -->
+            <rect x="175" y="135" width="70" height="55" rx="6" fill="#BAE6FD" stroke="#0284C7" stroke-width="3"/>
+            <line x1="210" y1="135" x2="210" y2="190" stroke="#0284C7" stroke-width="2"/>
+            <line x1="175" y1="162" x2="245" y2="162" stroke="#0284C7" stroke-width="2"/>
+            <!-- Karakter 1: Ayah/Kakak Menyapu -->
+            <circle cx="115" cy="175" r="16" fill="#FDBA74"/>
+            <path d="M100 170 Q115 152 130 170" fill="#1E293B"/>
+            <rect x="101" y="193" width="28" height="45" rx="8" fill="#0D9488"/>
+            <line x1="128" y1="205" x2="148" y2="255" stroke="#92400E" stroke-width="4" stroke-linecap="round"/>
+            <polygon points="140,255 156,255 162,272 134,272" fill="#F59E0B"/>
+            <!-- Karakter 2: Ibu/Adik Menyiram Tanaman -->
+            <circle cx="300" cy="180" r="15" fill="#FDBA74"/>
+            <circle cx="300" cy="172" r="16" fill="#7C2D12"/>
+            <rect x="287" y="197" width="26" height="43" rx="8" fill="#EC4899"/>
+            <!-- Pot Tanaman -->
+            <polygon points="335,245 357,245 353,270 339,270" fill="#B45309"/>
+            <circle cx="346" cy="235" r="12" fill="#16A34A"/>
+            <!-- Penyiram -->
+            <rect x="315" y="212" width="16" height="12" rx="3" fill="#3B82F6"/>
+            <line x1="331" y1="216" x2="342" y2="210" stroke="#3B82F6" stroke-width="3"/>
+            <!-- Label Banner -->
+            <rect x="115" y="75" width="190" height="28" rx="14" fill="#FFFFFF"/>
+            <text x="210" y="94" text-anchor="middle" font-family="Poppins, sans-serif" font-size="13" font-weight="700" fill="#0F766E">TEAMWORK AT HOME!</text>
+          </svg>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>📖 Petunjuk Penggunaan Media</h3>
+        <ol style="margin-left: 20px; margin-top: 10px; display: grid; gap: 8px;">
+          <li><strong>Isi Identitas:</strong> Ketik <em>Nama Lengkap</em> dan pilih <em>Kelas</em> pada halaman Home agar seluruh skor otomatis tersimpan.</li>
+          <li><strong>Vocabulary:</strong> Pelajari 12 kosakata <em>House Chores</em>, dengarkan audio pelafalan (🔊), coba <em>Flashcard</em>, dan mainkan <em>Tebak Gambar</em>.</li>
+          <li><strong>Grammar Corner:</strong> Pahami aturan kalimat perintah (<em>Verb 1</em>, <em>Please</em>, dan <em>Don't</em>) lengkap dengan contoh ilustrasi dan audio.</li>
+          <li><strong>Practice:</strong> Kerjakan 4 jenis latihan: <em>Matching Game</em>, <em>Fill in the Blanks</em>, <em>Multiple Choice Quiz</em>, dan <em>Arrange the Words</em>.</li>
+          <li><strong>Real-Life & Speaking:</strong> Jawab situasi sehari-hari dengan kalimat perintah dan praktikkan dialog berpasangan bersama teman.</li>
+          <li><strong>Final Project & Result:</strong> Tulis 5 kalimat instruksi <em>house chores</em>, cek kelengkapannya, lalu kirim hasil ke Google Sheets guru.</li>
+        </ol>
+
+        <h4 style="margin-top: 18px;">🌟 Integrasi Nilai Profil Pelajar Pancasila</h4>
+        <div class="p5-grid">
+          <div class="p5-item">
+            <strong>Mandiri</strong>
+            <p style="font-size: 0.9rem;">Mengerjakan latihan kosakata dan kuis secara mandiri.</p>
+          </div>
+          <div class="p5-item">
+            <strong>Gotong Royong</strong>
+            <p style="font-size: 0.9rem;">Bekerja sama dalam aktivitas <em>speaking practice</em> berpasangan.</p>
+          </div>
+          <div class="p5-item">
+            <strong>Bernalar Kritis</strong>
+            <p style="font-size: 0.9rem;">Memilih kata kerja (Verb 1) dan struktur instruksi yang tepat.</p>
+          </div>
+          <div class="p5-item">
+            <strong>Kreatif</strong>
+            <p style="font-size: 0.9rem;">Membuat instruksi sederhana berdasarkan situasi sehari-hari di rumah.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- B. LET'S LEARN – HOUSE CHORES VOCABULARY -->
+    <section id="learn" class="section">
+      <div class="card">
+        <span class="badge">Step 1 • Vocabulary</span>
+        <h2>Let's Learn – House Chores Vocabulary</h2>
+        <p>Pelajari 12 kosakata pekerjaan rumah tangga. Klik <strong>🔊 Listen</strong> untuk mendengar pengucapan atau ubah mode belajar di bawah ini:</p>
+
+        <div class="mode-bar">
+          <button class="btn btn-primary btn-sm" id="btnModeGrid" onclick="setVocabMode('grid')">📋 Semua Kosakata (12)</button>
+          <button class="btn btn-outline btn-sm" id="btnModeFlash" onclick="setVocabMode('flash')">🃏 Flashcards Interaktif</button>
+          <button class="btn btn-outline btn-sm" id="btnModeGuess" onclick="setVocabMode('guess')">🎯 Permainan Tebak Gambar</button>
+          <button class="btn btn-secondary btn-sm" onclick="toggleAllMeanings()">👁️ Tampilkan/Sembunyikan Semua Arti</button>
+        </div>
+
+        <!-- Mode 1: Grid -->
+        <div id="vocabGridMode" class="vocab-grid"></div>
+
+        <!-- Mode 2: Flashcards -->
+        <div id="vocabFlashMode" class="center-stage" style="display: none;">
+          <p style="font-weight: 700; color: var(--muted); margin-bottom: 8px;">
+            Kartu <span id="fcNum">1</span> dari 12 • Klik kartu untuk membalik!
+          </p>
+          <div class="flashcard" onclick="flipCard()">
+            <div id="fcFrontSide">
+              <div id="fcSvgBox" class="svg-box" style="width: 130px; height: 130px;"></div>
+              <div id="fcEnText" class="vocab-title" style="font-size: 1.6rem;">Sweep the floor</div>
+              <button class="btn btn-accent btn-sm" style="margin-top: 10px;" onclick="event.stopPropagation(); speakCurrentCard()">🔊 Listen</button>
+            </div>
+            <div id="fcBackSide" style="display: none;">
+              <span class="badge badge-orange">Arti Bahasa Indonesia</span>
+              <h2 id="fcIdText" style="color: var(--success); margin: 12px 0;">Menyapu lantai</h2>
+              <p id="fcExText" style="font-style: italic; color: var(--muted);">"Please sweep the floor every morning."</p>
+            </div>
+          </div>
+          <div style="display: flex; justify-content: center; gap: 12px; margin-top: 16px;">
+            <button class="btn btn-outline" onclick="moveCard(-1)">⬅️ Sebelumnya</button>
+            <button class="btn btn-primary" onclick="moveCard(1)">Berikutnya ➡️</button>
+          </div>
+        </div>
+
+        <!-- Mode 3: Tebak Gambar -->
+        <div id="vocabGuessMode" class="center-stage" style="display: none;">
+          <div style="background: #F8FAFC; border: 2px solid var(--primary); border-radius: 20px; padding: 24px;">
+            <span class="badge">Mini Game • Tebak Gambar</span>
+            <p style="font-weight: 700;">Aktivitas apakah yang ditunjukkan pada gambar ini?</p>
+            <div id="guessSvgBox" class="svg-box" style="width: 140px; height: 140px; margin-top: 14px;"></div>
+            <div id="guessOptions" class="guess-options"></div>
+            <div id="guessFeedback" class="feedback"></div>
+            <button class="btn btn-primary btn-sm" style="margin-top: 14px;" onclick="nextGuessQuestion()">➡️ Gambar Berikutnya</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- C. GRAMMAR CORNER – IMPERATIVE SENTENCES -->
+    <section id="grammar" class="section">
+      <div class="card">
+        <span class="badge">Step 2 • Grammar Corner</span>
+        <h2>Imperative Sentences (Kalimat Perintah / Instruksi)</h2>
+        <p><strong>Imperative sentences</strong> digunakan untuk memberikan perintah, instruksi, permintaan sopan, atau larangan dalam kehidupan sehari-hari.</p>
+
+        <div class="grammar-rules">
+          <div class="rule-card">
+            <h4>1️⃣ Gunakan Verb 1 (Kata Kerja Dasar)</h4>
+            <p>Kalimat perintah positif selalu diawali langsung dengan <strong>kata kerja bentuk pertama (Verb 1)</strong> tanpa subjek <em>You</em>.</p>
+            <p style="margin-top: 6px; color: var(--primary-dark); font-weight: 700;">Rumus: Verb 1 + Object!</p>
+          </div>
+          <div class="rule-card">
+            <h4>2️⃣ Gunakan "Please" Agar Sopan</h4>
+            <p>Tambahkan kata <strong>Please</strong> di awal atau akhir kalimat agar instruksi terdengar lebih sopan.</p>
+            <p style="margin-top: 6px; color: var(--primary-dark); font-weight: 700;">Contoh: Please clean your bedroom.</p>
+          </div>
+          <div class="rule-card">
+            <h4>3️⃣ Gunakan "Don't" Untuk Larangan</h4>
+            <p>Untuk melarang seseorang melakukan sesuatu, awali kalimat dengan <strong>Don't + Verb 1</strong>.</p>
+            <p style="margin-top: 6px; color: var(--danger); font-weight: 700;">Contoh: Don't make a mess!</p>
+          </div>
+        </div>
+
+        <h3 style="margin-top: 18px;">🔊 Contoh Kalimat & Ilustrasi</h3>
+        <div id="grammarExamplesGrid" class="example-grid"></div>
+      </div>
+    </section>
+
+    <!-- D. LET'S PRACTICE – INTERACTIVE EXERCISES -->
+    <section id="practice" class="section">
+      <div class="card">
+        <span class="badge">Step 3 • Interactive Exercises</span>
+        <h2>Let's Practice!</h2>
+        <p>Kerjakan keempat latihan interaktif berikut untuk menguji kemampuanmu.</p>
+
+        <div class="tab-bar">
+          <button class="tab-btn active" onclick="openPracticeTab('matching', this)">1️⃣ Matching Game</button>
+          <button class="tab-btn" onclick="openPracticeTab('blanks', this)">2️⃣ Fill in the Blanks</button>
+          <button class="tab-btn" onclick="openPracticeTab('quiz', this)">3️⃣ Multiple Choice (10 Soal)</button>
+          <button class="tab-btn" onclick="openPracticeTab('arrange', this)">4️⃣ Arrange the Words</button>
+        </div>
+
+        <!-- 1. Matching Game -->
+        <div id="prac-matching" class="practice-panel active">
+          <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
+            <p><strong>Petunjuk:</strong> Klik gambar aktivitas di kolom kiri, lalu klik instruksi Bahasa Inggris yang cocok di kolom kanan.</p>
+            <button class="btn btn-outline btn-sm" onclick="setupMatching()">🔄 Acak Soal</button>
+          </div>
+          <div id="matchFeedback" class="feedback"></div>
+          <div class="match-grid">
+            <div class="match-col" id="matchColLeft"></div>
+            <div class="match-col" id="matchColRight"></div>
+          </div>
+          <p style="margin-top: 12px; font-weight: 800;">Skor Matching Game: <span id="matchScoreLabel">0 / 6</span></p>
+        </div>
+
+        <!-- 2. Fill in the Blanks -->
+        <div id="prac-blanks" class="practice-panel">
+          <p><strong>Petunjuk:</strong> Lengkapi kalimat instruksi berikut dengan kata kerja (Verb 1) yang tepat!</p>
+          <div id="blanksList" style="margin: 12px 0;"></div>
+          <button class="btn btn-primary" onclick="evaluateBlanks()">✅ Check Answers</button>
+          <div id="blanksFeedback" class="feedback"></div>
+        </div>
+
+        <!-- 3. Multiple Choice Quiz -->
+        <div id="prac-quiz" class="practice-panel">
+          <p><strong>Petunjuk:</strong> Pilih jawaban yang paling tepat pada 10 soal pilihan ganda berikut.</p>
+          <div id="quizList" style="margin-top: 14px;"></div>
+          <button class="btn btn-success" onclick="evaluateQuiz()">🎯 Submit Quiz & Lihat Skor</button>
+          <div id="quizFeedback" class="feedback"></div>
+        </div>
+
+        <!-- 4. Arrange the Words -->
+        <div id="prac-arrange" class="practice-panel">
+          <p><strong>Petunjuk:</strong> Klik kata-kata acak di bawah ini untuk menyusunnya menjadi kalimat perintah (<em>Imperative Sentence</em>) yang benar. Klik kata di dalam kotak untuk membatalkan.</p>
+          <div id="arrangeList" style="margin-top: 14px;"></div>
+          <button class="btn btn-primary" onclick="evaluateArrange()">✅ Check Sentence Order</button>
+          <div id="arrangeFeedback" class="feedback"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- E & F. REAL-LIFE SITUATION & SPEAKING CHALLENGE -->
+    <section id="situation" class="section">
+      <div class="card">
+        <span class="badge">Step 4 • Real-Life Application</span>
+        <h2>E. Real-Life Situation – Give an Instruction</h2>
+        <p>Baca situasi di rumah berikut ini, lalu ketikkan kalimat perintah Bahasa Inggris yang tepat (contoh: <em>Sweep the floor!</em>).</p>
+        <div id="situationsContainer" style="margin-top: 14px;"></div>
+      </div>
+
+      <div class="card">
+        <span class="badge badge-orange">Step 5 • Pair Work (Gotong Royong)</span>
+        <h2>F. Speaking Challenge – Role Play</h2>
+        <p>Berpasanganlah dengan teman sebangkumu! <strong>Student A</strong> berperan sebagai orang tua/kakak yang memberi instruksi sopan, dan <strong>Student B</strong> merespons dengan baik. Klik <strong>🔊 Listen</strong> untuk meniru pelafalannya.</p>
+        <div id="speakingContainer" style="margin-top: 14px;"></div>
+      </div>
+    </section>
+
+    <!-- G. FINAL PROJECT – MY HOUSE CHORES INSTRUCTIONS -->
+    <section id="project" class="section">
+      <div class="card">
+        <span class="badge">Step 6 • Final Project</span>
+        <h2>G. My House Chores Instructions</h2>
+
+        <div style="background: var(--secondary-light); border: 2px solid var(--secondary); border-radius: 14px; padding: 16px; margin: 14px 0;">
+          <h3>🎯 Tugas Akhir: "Create five simple instructions about house chores."</h3>
+          <ul style="margin-left: 20px; margin-top: 8px; font-size: 0.95rem;">
+            <li>Buat minimal <strong>5 kalimat perintah</strong> sederhana tentang pekerjaan rumah.</li>
+            <li>Gunakan minimal <strong>5 kosakata house chores</strong> (<em>sweep, mop, wash, make, clean, water, feed, dll.</em>).</li>
+            <li>Gunakan minimal <strong>1 kalimat dengan kata "Please"</strong>.</li>
+            <li>Gunakan minimal <strong>1 kalimat larangan dengan kata "Don't"</strong>.</li>
+          </ul>
+        </div>
+
+        <label for="projectTextarea" style="font-weight: 800; font-size: 1.05rem;">✍️ Tuliskan 5 Kalimat Instruksimu di Sini (Satu kalimat per baris):</label>
+        <textarea id="projectTextarea" class="project-area" placeholder="1. Please sweep the floor in the living room.&#10;2. Wash the dishes after dinner!&#10;3. Make your bed every morning!&#10;4. Water the plants in the garden!&#10;5. Don't leave the trash on the floor!" oninput="saveProjectText()"></textarea>
+
+        <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+          <button class="btn btn-primary" onclick="checkFinalProject()">🔍 Check My Sentences</button>
+          <button class="btn btn-accent" onclick="speakProjectText()">🔊 Read Aloud</button>
+          <button class="btn btn-outline" onclick="copyMyWork()">📋 Copy My Work</button>
+          <button class="btn btn-outline" onclick="downloadMyWork()">📥 Download My Work</button>
+        </div>
+
+        <div id="projectReport" class="check-report" style="display: none;"></div>
+      </div>
+    </section>
+
+    <!-- H. LEARNING RESULT & GOOGLE WORKSPACE -->
+    <section id="result" class="section">
+      <div class="card">
+        <span class="badge">Step 7 • Learning Result</span>
+        <h2>H. Laporan Hasil Belajar Peserta Didik</h2>
+
+        <div style="background: #F8FAFC; border: 1px solid #CBD5E1; border-radius: 12px; padding: 16px; margin-top: 12px;">
+          <p><strong>Nama Peserta Didik:</strong> <span id="outName">-</span></p>
+          <p><strong>Kelas:</strong> <span id="outClass">-</span></p>
+          <p><strong>Tanggal Pengerjaan:</strong> <span id="outDate">-</span></p>
+        </div>
+
+        <div class="stats-grid">
+          <div class="stat-box">
+            <small>Nilai Multiple Choice Quiz</small>
+            <h3 id="outQuizScore">0 / 100</h3>
+            <small id="outQuizDetail">Benar: 0 | Salah: 0</small>
+          </div>
+          <div class="stat-box" style="background: var(--secondary-light);">
+            <small>Hasil Latihan Interaktif</small>
+            <h3 id="outPracticeTotal" style="color: #C2410C;">0%</h3>
+            <small id="outPracticeDetail">Match: 0/6 | Blanks: 0/6 | Arrange: 0/5</small>
+          </div>
+          <div class="stat-box" style="background: var(--success-light);">
+            <small>Status Final Project</small>
+            <h3 id="outProjectStatus" style="color: var(--success); font-size: 1.15rem; margin-top: 8px;">Belum Dicek</h3>
+            <small id="outProjectNote">Minimal 5 kalimat instruksi</small>
+          </div>
+        </div>
+
+        <div>
+          <h4>📝 Hasil Final Project (5 Kalimat Instruksi):</h4>
+          <pre id="outProjectPreview" style="background: #F8FAFC; border-left: 4px solid var(--primary); padding: 12px 16px; border-radius: 8px; margin-top: 8px; white-space: pre-wrap; font-family: inherit;">(Belum ada kalimat yang ditulis)</pre>
+        </div>
+
+        <!-- Integrasi Google Workspace -->
+        <div class="gworkspace-panel">
+          <h3>☁️ Integrasi Google Workspace (Google Sheets & Docs)</h3>
+          <p style="font-size: 0.95rem; margin-top: 4px;">
+            Tekan tombol <strong>Submit My Result</strong> di bawah ini untuk menyimpan nilaimu ke Google Spreadsheet guru.
+          </p>
+          <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 14px;">
+            <button class="btn btn-success" id="btnSubmitResult" onclick="submitResultToGoogleSheets()">📤 Submit My Result</button>
+            <a class="btn btn-outline" href="#" target="_blank" onclick="return handleWorkspaceLink(event, 'sheet')">📊 Open Google Spreadsheet</a>
+            <a class="btn btn-outline" href="#" target="_blank" onclick="return handleWorkspaceLink(event, 'docs')">📄 Open Google Docs Worksheet</a>
+          </div>
+          <p id="gsStatusText" style="margin-top: 12px; font-weight: 700;"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="toast" class="toast"></div>
+
+  <script>
+    // =========================================================================
+    // KONFIGURASI GOOGLE WORKSPACE
+    // =========================================================================
+    const GOOGLE_SCRIPT_URL = "MASUKKAN_URL_GOOGLE_APPS_SCRIPT";
+    const GOOGLE_SPREADSHEET_URL = "MASUKKAN_URL_GOOGLE_SPREADSHEET";
+    const GOOGLE_DOCS_WORKSHEET_URL = "MASUKKAN_URL_GOOGLE_DOCS";
+
+    // =========================================================================
+    // DATA 12 KOSAKATA HOUSE CHORES + ILUSTRASI SVG
+    // =========================================================================
+    const choresData = [
+      {
+        id: 1,
+        en: "Sweep the floor",
+        indo: "Menyapu lantai",
+        example: "Please sweep the floor every morning.",
+        svg: `<svg viewBox="0 0 64 64" width="64" height="64"><line x1="20" y1="10" x2="40" y2="42" stroke="#92400E" stroke-width="4" stroke-linecap="round"/><polygon points="32,40 48,40 54,56 26,56" fill="#F59E0B"/><line x1="12" y1="56" x2="54" y2="56" stroke="#94A3B8" stroke-width="2"/></svg>`
+      },
+      {
+        id: 2,
+        en: "Mop the floor",
+        indo: "Mengepel lantai",
+        example: "Mop the floor after sweeping it!",
+        svg: `<svg viewBox="0 0 64 64" width="64" height="64"><line x1="32" y1="8" x2="32" y2="44" stroke="#0284C7" stroke-width="4" stroke-linecap="round"/><rect x="18" y="42" width="28" height="10" rx="4" fill="#38BDF8"/><ellipse cx="32" cy="55" rx="20" ry="4" fill="#BAE6FD"/></svg>`
+      },
+      {
+        id: 3,
+        en: "Wash the dishes",
+        indo: "Mencuci piring",
+        example: "Please wash the dishes after dinner.",
+        svg: `<svg viewBox="0 0 64 64" width="64" height="64"><circle cx="32" cy="34" r="18" fill="#E0F2FE" stroke="#0284C7" stroke-width="3"/><circle cx="32" cy="34" r="10" fill="#FFF"/><circle cx="16" cy="18" r="5" fill="#7DD3FC"/><circle cx="48" cy="16" r="6" fill="#7DD3FC"/></svg>`
+      },
+      {
+        id: 4,
+        en: "Make the bed",
+        indo: "Merapikan tempat tidur",
+        example: "Make your bed when you wake up!",
+        svg: `<svg viewBox="0 0 64 64" width="64" height="64"><rect x="8" y="28" width="48" height="20" rx="4" fill="#0D9488"/><rect x="8" y="18" width="8" height="32" rx="2" fill="#115E59"/><rect x="16" y="26" width="14" height="8" rx="3" fill="#FBBF24"/><rect x="32" y="30" width="22" height="12" rx="3" fill="#CCFBF1"/></svg>`
+      },
+      {
+        id: 5,
+        en: "Clean the bedroom",
+        indo: "Membersihkan kamar tidur",
+        example: "Please clean your bedroom on Sunday.",
+        svg: `<svg viewBox="0 0 64 64" width="64" height="64"><polygon points="32,10 10,28 54,28" fill="#F97316"/><rect x="16" y="28" width="32" height="26" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/><path d="M46 14 L48 19 L53 21 L48 23 L46 28 L44 23 L39 21 L44 19 Z" fill="#FBBF24"/></svg>`
+      },
+      {
+        id: 6,
+        en: "Take out the trash",
+        indo: "Membuang sampah",
+        example: "Take out the trash before it smells!",
+        svg: `<svg viewBox="0 0 64 64" width="64" height="64"><polygon points="20,22 44,22 40,54 24,54" fill="#64748B"/><rect x="17" y="16" width="30" height="5" rx="2" fill="#475569"/><rect x="27" y="11" width="10" height="5" rx="2" fill="#475569"/></svg>`
+      },
+      {
+        id: 7,
+        en: "Water the plants",
+        indo: "Menyiram tanaman",
+        example: "Water the plants every afternoon!",
+        svg: `<svg viewBox="0 0 64 64" width="64" height="64"><polygon points="22,36 42,36 38,54 26,54" fill="#B45309"/><circle cx="32" cy="26" r="12" fill="#16A34A"/><circle cx="24" cy="28" r="8" fill="#22C55E"/><circle cx="40" cy="28" r="8" fill="#22C55E"/><circle cx="16" cy="14" r="3" fill="#38BDF8"/></svg>`
+      },
+      {
+        id: 8,
+        en: "Wash the clothes",
+        indo: "Mencuci pakaian",
+        example: "Help your mother wash the clothes.",
+        svg: `<svg viewBox="0 0 64 64" width="64" height="64"><rect x="14" y="10" width="36" height="44" rx="6" fill="#E2E8F0" stroke="#64748B" stroke-width="3"/><circle cx="32" cy="34" r="12" fill="#38BDF8" stroke="#0284C7" stroke-width="3"/><circle cx="22" cy="17" r="2.5" fill="#0D9488"/></svg>`
+      },
+      {
+        id: 9,
+        en: "Iron the clothes",
+        indo: "Menyetrika pakaian",
+        example: "Be careful when you iron the clothes.",
+        svg: `<svg viewBox="0 0 64 64" width="64" height="64"><path d="M14 44 L52 44 L44 26 L22 26 Z" fill="#F97316"/><path d="M22 26 L22 18 L40 18 L42 26" fill="none" stroke="#1E293B" stroke-width="4"/><line x1="10" y1="48" x2="54" y2="48" stroke="#94A3B8" stroke-width="3"/></svg>`
+      },
+      {
+        id: 10,
+        en: "Feed the cat",
+        indo: "Memberi makan kucing",
+        example: "Don't forget to feed the cat!",
+        svg: `<svg viewBox="0 0 64 64" width="64" height="64"><circle cx="32" cy="34" r="15" fill="#FBBF24"/><polygon points="18,24 22,12 29,21" fill="#F59E0B"/><polygon points="46,24 42,12 35,21" fill="#F59E0B"/><circle cx="27" cy="32" r="2" fill="#1E293B"/><circle cx="37" cy="32" r="2" fill="#1E293B"/><polygon points="30,36 34,36 32,39" fill="#EC4899"/></svg>`
+      },
+      {
+        id: 11,
+        en: "Set the table",
+        indo: "Menyiapkan meja makan",
+        example: "Please set the table for dinner.",
+        svg: `<svg viewBox="0 0 64 64" width="64" height="64"><rect x="10" y="30" width="44" height="6" rx="2" fill="#B45309"/><rect x="16" y="36" width="5" height="18" fill="#78350F"/><rect x="43" y="36" width="5" height="18" fill="#78350F"/><ellipse cx="32" cy="27" rx="10" ry="3" fill="#FFF" stroke="#0284C7" stroke-width="2"/></svg>`
+      },
+      {
+        id: 12,
+        en: "Cook dinner",
+        indo: "Memasak makan malam",
+        example: "My parents cook dinner in the kitchen.",
+        svg: `<svg viewBox="0 0 64 64" width="64" height="64"><rect x="16" y="28" width="32" height="20" rx="4" fill="#475569"/><rect x="12" y="24" width="40" height="4" rx="2" fill="#1E293B"/><path d="M24 18 Q26 12 24 8" stroke="#94A3B8" stroke-width="2.5" fill="none"/><path d="M38 18 Q40 12 38 8" stroke="#94A3B8" stroke-width="2.5" fill="none"/></svg>`
+      }
+    ];
+
+    // =========================================================================
+    // DATA GRAMMAR EXAMPLES
+    // =========================================================================
+    const grammarExamples = [
+      { text: "Sweep the floor!", note: "Verb 1 (Sweep) di awal kalimat", choreId: 1 },
+      { text: "Wash the dishes!", note: "Verb 1 (Wash) untuk instruksi langsung", choreId: 3 },
+      { text: "Make your bed!", note: "Verb 1 (Make) + objek", choreId: 4 },
+      { text: "Please clean your bedroom.", note: "Menggunakan 'Please' agar sopan", choreId: 5 },
+      { text: "Don't leave the trash on the floor.", note: "Larangan menggunakan 'Don't + Verb 1'", choreId: 6 },
+      { text: "Don't make a mess!", note: "Larangan singkat dengan 'Don't'", choreId: 10 }
+    ];
+
+    // =========================================================================
+    // DATA LATIHAN (FILL BLANKS, QUIZ 10 SOAL, ARRANGE WORDS)
+    // =========================================================================
+    const blanksQuestions = [
+      { before: "1. ", after: " the floor! It is very dusty.", ans: "Sweep" },
+      { before: "2. ", after: " the dishes in the kitchen sink!", ans: "Wash" },
+      { before: "3. ", after: " the plants in the garden every morning!", ans: "Water" },
+      { before: "4. ", after: " your bed before going to school!", ans: "Make" },
+      { before: "5. Please ", after: " the cat. It looks hungry.", ans: "feed" },
+      { before: "6. ", after: " out the trash! The bin is full.", ans: "Take" }
+    ];
+
+    const quizQuestions = [
+      { q: "1. What is the English for 'Mengepel lantai'?", opts: ["Sweep the floor", "Mop the floor", "Set the table", "Make the bed"], ans: 1 },
+      { q: "2. Which word is used to make an instruction more polite?", opts: ["Don't", "Quickly", "Please", "Never"], ans: 2 },
+      { q: "3. Which word is used to give a prohibition (larangan)?", opts: ["Please", "Do", "Don't", "Let's"], ans: 2 },
+      { q: "4. '______ your bedroom! It is very messy.'", opts: ["Clean", "Cleans", "Cleaning", "Cleaned"], ans: 0 },
+      { q: "5. '______ leave dirty plates on the table!'", opts: ["Please", "Don't", "Do", "Are"], ans: 1 },
+      { q: "6. Mother is preparing food for tonight. She is going to ______.", opts: ["iron the clothes", "water the plants", "cook dinner", "feed the cat"], ans: 2 },
+      { q: "7. Before eating together, we put plates and spoons on the dining table. We ______.", opts: ["set the table", "make the bed", "wash the clothes", "mop the floor"], ans: 0 },
+      { q: "8. Which sentence is a CORRECT imperative sentence?", opts: ["You sweeping the floor!", "Sweeps the floor!", "Please sweep the floor.", "To sweep the floor!"], ans: 2 },
+      { q: "9. The clothes are wrinkled (kusut). Please ______.", opts: ["water the plants", "iron the clothes", "take out the trash", "feed the cat"], ans: 1 },
+      { q: "10. '______ the cat! It hasn't eaten since morning.'", opts: ["Feed", "Wash", "Sweep", "Iron"], ans: 0 }
+    ];
+
+    const arrangeQuestions = [
+      { id: 0, words: ["floor", "the", "Sweep"], correct: "Sweep the floor" },
+      { id: 1, words: ["dishes", "the", "Wash"], correct: "Wash the dishes" },
+      { id: 2, words: ["bed", "your", "Make"], correct: "Make your bed" },
+      { id: 3, words: ["bedroom", "clean", "Please", "your"], correct: "Please clean your bedroom" },
+      { id: 4, words: ["a", "Don't", "mess", "make"], correct: "Don't make a mess" }
+    ];
+
+    const realLifeSituations = [
+      { id: 1, situation: "Situation 1: The floor is dirty.", expected: ["sweep the floor", "please sweep the floor", "mop the floor", "please mop the floor"], sample: "Sweep the floor!" },
+      { id: 2, situation: "Situation 2: There are dirty plates in the kitchen.", expected: ["wash the dishes", "please wash the dishes"], sample: "Wash the dishes!" },
+      { id: 3, situation: "Situation 3: The bedroom is messy.", expected: ["clean the bedroom", "clean your bedroom", "please clean the bedroom", "please clean your bedroom"], sample: "Clean the bedroom!" },
+      { id: 4, situation: "Situation 4: The plants are dry.", expected: ["water the plants", "please water the plants"], sample: "Water the plants!" },
+      { id: 5, situation: "Situation 5: The trash bin is full.", expected: ["take out the trash", "please take out the trash"], sample: "Take out the trash!" }
+    ];
+
+    const speakingDialogues = [
+      { a: "Please sweep the floor.", b: "Okay, I will sweep the floor." },
+      { a: "Wash the dishes, please.", b: "Sure! I will wash them right now." },
+      { a: "Make your bed before breakfast!", b: "Alright, Mom. I am making my bed now." },
+      { a: "Please water the plants in the yard.", b: "Yes, Dad! Let me get the watering can." },
+      { a: "Don't forget to feed the cat!", b: "Don't worry, I will feed the cat after this." }
+    ];
+
+    // =========================================================================
+    // STATE & LOCAL STORAGE
+    // =========================================================================
+    let state = {
+      name: "",
+      studentClass: "",
+      matchScore: 0,
+      blanksScore: 0,
+      arrangeScore: 0,
+      quizAnswers: Array(10).fill(null),
+      quizScore: 0,
+      quizCorrect: 0,
+      quizWrong: 0,
+      projectText: "",
+      projectPassed: false,
+      projectNote: "Belum dicek"
+    };
+
+    let cardIdx = 0;
+    let cardFlipped = false;
+    let showAllMeaningFlag = false;
+    let currentGuessItem = null;
+    let selectedMatchLeft = null;
+    let arrangeUserOrders = arrangeQuestions.map(() => []);
+
+    window.addEventListener("DOMContentLoaded", () => {
+      const saved = localStorage.getItem("houseChoresGrade7State");
+      if (saved) {
+        try {
+          state = { ...state, ...JSON.parse(saved) };
+        } catch (e) {}
+      }
+
+      document.getElementById("inpName").value = state.name || "";
+      document.getElementById("inpClass").value = state.studentClass || "";
+      document.getElementById("projectTextarea").value = state.projectText || "";
+
+      renderVocabGrid();
+      updateFlashcard();
+      nextGuessQuestion();
+      renderGrammarExamples();
+      setupMatching();
+      renderBlanks();
+      renderQuiz();
+      renderArrange();
+      renderSituations();
+      renderSpeaking();
+      refreshResultPage();
+    });
+
+    function saveState() {
+      localStorage.setItem("houseChoresGrade7State", JSON.stringify(state));
+      refreshResultPage();
+    }
+
+    function notify(text) {
+      const t = document.getElementById("toast");
+      t.textContent = text;
+      t.style.display = "block";
+      setTimeout(() => { t.style.display = "none"; }, 2600);
+    }
+
+    // =========================================================================
+    // NAVIGATION & IDENTITY
+    // =========================================================================
+    function goPage(id) {
+      document.querySelectorAll(".section").forEach(s => s.classList.remove("active"));
+      document.getElementById(id).classList.add("active");
+      const order = ["home", "learn", "grammar", "practice", "situation", "project", "result"];
+      document.querySelectorAll(".nav-btn").forEach((btn, i) => {
+        btn.classList.toggle("active", order[i] === id);
+      });
+      if (id === "result") refreshResultPage();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function saveIdentity() {
+      state.name = document.getElementById("inpName").value.trim();
+      state.studentClass = document.getElementById("inpClass").value;
+      saveState();
+    }
+
+    function handleStartLearning() {
+      saveIdentity();
+      if (!state.name || !state.studentClass) {
+        notify("⚠️ Silakan isi Nama dan Kelas terlebih dahulu!");
+        document.getElementById("inpName").focus();
+        return;
+      }
+      notify(`Selamat belajar, ${state.name}! 🎉`);
+      goPage("learn");
+    }
+
+    // =========================================================================
+    // AUDIO SPEECH
+    // =========================================================================
+    function speak(text) {
+      if ("speechSynthesis" in window) {
+        window.speechSynthesis.cancel();
+        const u = new SpeechSynthesisUtterance(text);
+        u.lang = "en-US";
+        u.rate = 0.9;
+        window.speechSynthesis.speak(u);
+      } else {
+        notify("Browser tidak mendukung audio pengucapan.");
+      }
+    }
+
+    // =========================================================================
+    // B. VOCABULARY, FLASHCARD & GUESS GAME
+    // =========================================================================
+    function renderVocabGrid() {
+      const container = document.getElementById("vocabGridMode");
+      container.innerHTML = choresData.map(item => `
+        <div class="vocab-card">
+          <div>
+            <div class="svg-box">${item.svg}</div>
+            <div class="vocab-title">${item.id}. ${item.en}</div>
+            <div class="vocab-meaning ${showAllMeaningFlag ? 'show' : ''}" id="mean-${item.id}">${item.indo}</div>
+          </div>
+          <div style="display: flex; gap: 6px; justify-content: center; margin-top: 10px;">
+            <button class="btn btn-accent btn-sm" onclick="speak('${item.en}')">🔊 Listen</button>
+            <button class="btn btn-outline btn-sm" onclick="toggleMeaning(${item.id})">👁️ Arti</button>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    function toggleMeaning(id) {
+      document.getElementById(`mean-${id}`).classList.toggle("show");
+    }
+
+    function toggleAllMeanings() {
+      showAllMeaningFlag = !showAllMeaningFlag;
+      document.querySelectorAll(".vocab-meaning").forEach(el => {
+        el.classList.toggle("show", showAllMeaningFlag);
+      });
+    }
+
+    function setVocabMode(mode) {
+      document.getElementById("vocabGridMode").style.display = mode === "grid" ? "grid" : "none";
+      document.getElementById("vocabFlashMode").style.display = mode === "flash" ? "block" : "none";
+      document.getElementById("vocabGuessMode").style.display = mode === "guess" ? "block" : "none";
+
+      document.getElementById("btnModeGrid").className = mode === "grid" ? "btn btn-primary btn-sm" : "btn btn-outline btn-sm";
+      document.getElementById("btnModeFlash").className = mode === "flash" ? "btn btn-primary btn-sm" : "btn btn-outline btn-sm";
+      document.getElementById("btnModeGuess").className = mode === "guess" ? "btn btn-primary btn-sm" : "btn btn-outline btn-sm";
+    }
+
+    function updateFlashcard() {
+      const item = choresData[cardIdx];
+      cardFlipped = false;
+      document.getElementById("fcFrontSide").style.display = "block";
+      document.getElementById("fcBackSide").style.display = "none";
+      document.getElementById("fcNum").textContent = cardIdx + 1;
+      document.getElementById("fcSvgBox").innerHTML = item.svg;
+      document.getElementById("fcEnText").textContent = item.en;
+      document.getElementById("fcIdText").textContent = item.indo;
+      document.getElementById("fcExText").textContent = `"${item.example}"`;
+    }
+
+    function flipCard() {
+      cardFlipped = !cardFlipped;
+      document.getElementById("fcFrontSide").style.display = cardFlipped ? "none" : "block";
+      document.getElementById("fcBackSide").style.display = cardFlipped ? "block" : "none";
+    }
+
+    function moveCard(step) {
+      cardIdx = (cardIdx + step + choresData.length) % choresData.length;
+      updateFlashcard();
+    }
+
+    function speakCurrentCard() {
+      speak(choresData[cardIdx].en);
+    }
+
+    function nextGuessQuestion() {
+      const fb = document.getElementById("guessFeedback");
+      fb.className = "feedback";
+      fb.textContent = "";
+
+      const shuffled = [...choresData].sort(() => 0.5 - Math.random());
+      currentGuessItem = shuffled[0];
+      const options = shuffled.slice(0, 4).sort(() => 0.5 - Math.random());
+
+      document.getElementById("guessSvgBox").innerHTML = currentGuessItem.svg;
+      document.getElementById("guessOptions").innerHTML = options.map(opt => `
+        <button class="btn btn-outline" onclick="checkGuess(${opt.id})">${opt.en}</button>
+      `).join("");
+    }
+
+    function checkGuess(chosenId) {
+      const fb = document.getElementById("guessFeedback");
+      if (chosenId === currentGuessItem.id) {
+        fb.className = "feedback ok";
+        fb.textContent = `🎉 Excellent! Jawaban benar: ${currentGuessItem.en} (${currentGuessItem.indo})`;
+        speak(currentGuessItem.en);
+      } else {
+        fb.className = "feedback err";
+        fb.textContent = "❌ Try Again! Perhatikan gambar aktivitasnya sekali lagi.";
+      }
+    }
+
+    // =========================================================================
+    // C. GRAMMAR EXAMPLES
+    // =========================================================================
+    function renderGrammarExamples() {
+      const grid = document.getElementById("grammarExamplesGrid");
+      grid.innerHTML = grammarExamples.map(ex => {
+        const chore = choresData.find(c => c.id === ex.choreId);
+        return `
+          <div class="example-item">
+            <div style="width: 56px; height: 56px; flex-shrink: 0;">${chore ? chore.svg : ""}</div>
+            <div style="flex: 1;">
+              <strong style="font-size: 1.05rem; color: var(--primary-dark);">${ex.text}</strong>
+              <p style="font-size: 0.85rem; color: var(--muted);">${ex.note}</p>
+            </div>
+            <button class="btn btn-accent btn-sm" onclick="speak(\`${ex.text}\`)">🔊</button>
+          </div>
+        `;
+      }).join("");
+    }
+
+    // =========================================================================
+    // D. PRACTICE EXERCISES
+    // =========================================================================
+    function openPracticeTab(tab, btn) {
+      document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      document.querySelectorAll(".practice-panel").forEach(p => p.classList.remove("active"));
+      document.getElementById(`prac-${tab}`).classList.add("active");
+    }
+
+    // 1. Matching
+    function setupMatching() {
+      selectedMatchLeft = null;
+      let count = 0;
+      document.getElementById("matchScoreLabel").textContent = "0 / 6";
+      const fb = document.getElementById("matchFeedback");
+      fb.className = "feedback";
+
+      const subset = [...choresData].sort(() => 0.5 - Math.random()).slice(0, 6);
+      const rightItems = [...subset].sort(() => 0.5 - Math.random());
+
+      document.getElementById("matchColLeft").innerHTML = subset.map(item => `
+        <div class="match-card" id="ml-${item.id}" onclick="pickMatchLeft(${item.id})">
+          <div style="width: 40px; height: 40px;">${item.svg}</div>
+          <span>${item.indo}</span>
+        </div>
+      `).join("");
+
+      document.getElementById("matchColRight").innerHTML = rightItems.map(item => `
+        <div class="match-card" id="mr-${item.id}" onclick="pickMatchRight(${item.id})">
+          <span>💬 ${item.en}!</span>
+        </div>
+      `).join("");
+    }
+
+    function pickMatchLeft(id) {
+      const el = document.getElementById(`ml-${id}`);
+      if (el.classList.contains("matched")) return;
+      document.querySelectorAll("#matchColLeft .match-card").forEach(c => c.classList.remove("selected"));
+      el.classList.add("selected");
+      selectedMatchLeft = id;
+    }
+
+    function pickMatchRight(id) {
+      const rightEl = document.getElementById(`mr-${id}`);
+      if (rightEl.classList.contains("matched") || selectedMatchLeft === null) return;
+
+      const leftEl = document.getElementById(`ml-${selectedMatchLeft}`);
+      const fb = document.getElementById("matchFeedback");
+
+      if (selectedMatchLeft === id) {
+        leftEl.classList.remove("selected");
+        leftEl.classList.add("matched");
+        rightEl.classList.add("matched");
+        const matchedNow = document.querySelectorAll("#matchColLeft .matched").length;
+        state.matchScore = matchedNow;
+        document.getElementById("matchScoreLabel").textContent = `${matchedNow} / 6`;
+        fb.className = "feedback ok";
+        fb.textContent = matchedNow === 6 ? "🎉 Excellent! Semua gambar cocok!" : "✅ Correct Answer!";
+        speak(choresData.find(c => c.id === id).en);
+        selectedMatchLeft = null;
+        saveState();
+      } else {
+        rightEl.classList.add("wrong");
+        fb.className = "feedback err";
+        fb.textContent = "❌ Try Again! Pasangan belum tepat.";
+        setTimeout(() => rightEl.classList.remove("wrong"), 550);
+      }
+    }
+
+    // 2. Fill in the Blanks
+    function renderBlanks() {
+      const verbPool = ["Sweep", "Wash", "Water", "Make", "feed", "Take", "Clean", "Iron"];
+      document.getElementById("blanksList").innerHTML = blanksQuestions.map((item, i) => `
+        <div class="blank-item">
+          <span>${item.before}</span>
+          <select class="blank-select" id="blk-${i}">
+            <option value="">-- pilih kata kerja --</option>
+            ${verbPool.map(v => `<option value="${v}">${v}</option>`).join("")}
+          </select>
+          <span>${item.after}</span>
+          <strong id="blk-res-${i}"></strong>
+        </div>
+      `).join("");
+    }
+
+    function evaluateBlanks() {
+      let okCount = 0;
+      blanksQuestions.forEach((item, i) => {
+        const val = document.getElementById(`blk-${i}`).value;
+        const badge = document.getElementById(`blk-res-${i}`);
+        if (val === item.ans) {
+          okCount++;
+          badge.textContent = "✅ Correct Answer!";
+          badge.style.color = "var(--success)";
+        } else {
+          badge.textContent = "❌ Try Again!";
+          badge.style.color = "var(--danger)";
+        }
+      });
+
+      state.blanksScore = okCount;
+      saveState();
+
+      const fb = document.getElementById("blanksFeedback");
+      if (okCount === blanksQuestions.length) {
+        fb.className = "feedback ok";
+        fb.textContent = `🎉 Excellent! Semua ${okCount} kalimat perintah terisi dengan tepat!`;
+      } else {
+        fb.className = "feedback err";
+        fb.textContent = `👏 Good Job! Benar ${okCount} dari ${blanksQuestions.length}. Perbaiki yang masih bertanda merah.`;
+      }
+    }
+
+    // 3. Multiple Choice Quiz
+    function renderQuiz() {
+      const abc = ["A", "B", "C", "D"];
+      document.getElementById("quizList").innerHTML = quizQuestions.map((item, qIdx) => `
+        <div class="quiz-box">
+          <p style="font-weight: 800;">${item.q}</p>
+          <div class="quiz-opts">
+            ${item.opts.map((opt, oIdx) => `
+              <button class="quiz-opt ${state.quizAnswers[qIdx] === oIdx ? 'selected' : ''}"
+                      id="qopt-${qIdx}-${oIdx}"
+                      onclick="chooseQuizOpt(${qIdx}, ${oIdx})">
+                <strong>${abc[oIdx]}.</strong> ${opt}
+              </button>
+            `).join("")}
+          </div>
+          <div id="qfb-${qIdx}" class="feedback"></div>
+        </div>
+      `).join("");
+    }
+
+    function chooseQuizOpt(qIdx, oIdx) {
+      state.quizAnswers[qIdx] = oIdx;
+      for (let i = 0; i < 4; i++) {
+        document.getElementById(`qopt-${qIdx}-${i}`).classList.remove("selected");
+      }
+      document.getElementById(`qopt-${qIdx}-${oIdx}`).classList.add("selected");
+      saveState();
+    }
+
+    function evaluateQuiz() {
+      let correct = 0;
+      let wrong = 0;
+
+      quizQuestions.forEach((item, qIdx) => {
+        const picked = state.quizAnswers[qIdx];
+        const fb = document.getElementById(`qfb-${qIdx}`);
+        if (picked === item.ans) {
+          correct++;
+          fb.className = "feedback ok";
+          fb.textContent = "✅ Correct Answer! Good Job!";
+        } else {
+          wrong++;
+          fb.className = "feedback err";
+          fb.textContent = picked === null
+            ? "⚠️ Belum dipilih. Try Again!"
+            : `❌ Try Again! Jawaban yang benar: ${item.opts[item.ans]}`;
+        }
+      });
+
+      const score = correct * 10;
+      state.quizScore = score;
+      state.quizCorrect = correct;
+      state.quizWrong = wrong;
+      saveState();
+
+      const summary = document.getElementById("quizFeedback");
+      summary.className = score >= 80 ? "feedback ok" : "feedback err";
+      summary.textContent = score >= 80
+        ? `🏆 Excellent! Nilai Kuis Kamu: ${score} / 100 (Benar: ${correct}, Salah: ${wrong}).`
+        : `👍 Good Job! Nilai Kuis Kamu: ${score} / 100 (Benar: ${correct}, Salah: ${wrong}). Silakan perbaiki jika ingin mencoba lagi.`;
+    }
+
+    // 4. Arrange the Words
+    function renderArrange() {
+      const container = document.getElementById("arrangeList");
+      container.innerHTML = arrangeQuestions.map((item, idx) => `
+        <div class="arrange-card">
+          <p style="font-weight: 800;">Soal ${idx + 1}: Susun kata berikut menjadi kalimat perintah yang benar!</p>
+          <div class="answer-slot" id="slot-${idx}">
+            <span style="color: var(--muted); font-size: 0.9rem;">Klik kata di bawah untuk menyusun kalimat...</span>
+          </div>
+          <div class="word-bank" id="bank-${idx}">
+            ${item.words.map((w, wIdx) => `
+              <button class="word-chip" id="chip-${idx}-${wIdx}" onclick="toggleArrangeWord(${idx}, ${wIdx})">${w}</button>
+            `).join("")}
+          </div>
+          <div id="arr-fb-${idx}" class="feedback"></div>
+        </div>
+      `).join("");
+    }
+
+    function toggleArrangeWord(qIdx, wIdx) {
+      const currentOrder = arrangeUserOrders[qIdx];
+      const pos = currentOrder.indexOf(wIdx);
+      const chip = document.getElementById(`chip-${qIdx}-${wIdx}`);
+
+      if (pos === -1) {
+        currentOrder.push(wIdx);
+        chip.classList.add("placed");
+      } else {
+        currentOrder.splice(pos, 1);
+        chip.classList.remove("placed");
+      }
+
+      const slot = document.getElementById(`slot-${qIdx}`);
+      if (currentOrder.length === 0) {
+        slot.innerHTML = `<span style="color: var(--muted); font-size: 0.9rem;">Klik kata di bawah untuk menyusun kalimat...</span>`;
+      } else {
+        slot.innerHTML = currentOrder.map(i => `
+          <button class="word-chip placed" onclick="toggleArrangeWord(${qIdx}, ${i})">${arrangeQuestions[qIdx].words[i]}</button>
+        `).join("");
+      }
+    }
+
+    function evaluateArrange() {
+      let correctCount = 0;
+      arrangeQuestions.forEach((item, idx) => {
+        const formed = arrangeUserOrders[idx].map(i => item.words[i]).join(" ");
+        const fb = document.getElementById(`arr-fb-${idx}`);
+        if (formed === item.correct) {
+          correctCount++;
+          fb.className = "feedback ok";
+          fb.textContent = `✅ Excellent! "${item.correct}!"`;
+        } else {
+          fb.className = "feedback err";
+          fb.textContent = `❌ Try Again! Susunanmu: "${formed || '(kosong)'}"`;
+        }
+      });
+
+      state.arrangeScore = correctCount;
+      saveState();
+
+      const totalFb = document.getElementById("arrangeFeedback");
+      totalFb.className = correctCount === arrangeQuestions.length ? "feedback ok" : "feedback err";
+      totalFb.textContent = `Hasil Arrange the Words: Benar ${correctCount} dari ${arrangeQuestions.length} kalimat.`;
+    }
+
+    // =========================================================================
+    // E & F. REAL-LIFE SITUATION & SPEAKING CHALLENGE
+    // =========================================================================
+    function renderSituations() {
+      document.getElementById("situationsContainer").innerHTML = realLifeSituations.map(item => `
+        <div class="situation-card">
+          <p style="font-weight: 800; color: var(--primary-dark);">${item.situation}</p>
+          <p style="font-size: 0.9rem; color: var(--muted);">What should you say? (Tulis kalimat perintah dalam Bahasa Inggris)</p>
+          <div class="situation-input-row">
+            <input type="text" id="sit-inp-${item.id}" placeholder="Ketik jawabanmu di sini..." />
+            <button class="btn btn-primary btn-sm" onclick="checkSituation(${item.id})">Check</button>
+          </div>
+          <div id="sit-fb-${item.id}" class="feedback"></div>
+        </div>
+      `).join("");
+    }
+
+    function checkSituation(id) {
+      const item = realLifeSituations.find(s => s.id === id);
+      const raw = document.getElementById(`sit-inp-${id}`).value.trim().toLowerCase().replace(/[.!?]+$/g, "");
+      const fb = document.getElementById(`sit-fb-${id}`);
+
+      if (item.expected.includes(raw)) {
+        fb.className = "feedback ok";
+        fb.textContent = `🎉 Good Job! Kalimat perintah yang tepat: "${item.sample}"`;
+        speak(item.sample);
+      } else {
+        fb.className = "feedback err";
+        fb.textContent = `❌ Try Again! Petunjuk: Gunakan kata kerja yang sesuai, misalnya "${item.sample}"`;
+      }
+    }
+
+    function renderSpeaking() {
+      document.getElementById("speakingContainer").innerHTML = speakingDialogues.map((d, i) => `
+        <div class="dialogue-card">
+          <span class="badge">Dialogue ${i + 1}</span>
+          <p><span class="role-a">Student A (Parent):</span> "${d.a}"</p>
+          <p style="margin-top: 4px;"><span class="role-b">Student B (Child):</span> "${d.b}"</p>
+          <div style="display: flex; gap: 8px; margin-top: 10px;">
+            <button class="btn btn-accent btn-sm" onclick="speak(\`${d.a}\`)">🔊 Listen A</button>
+            <button class="btn btn-success btn-sm" onclick="speak(\`${d.b}\`)">🔊 Listen B</button>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    // =========================================================================
+    // G. FINAL PROJECT CHECKER, COPY & DOWNLOAD
+    // =========================================================================
+    function saveProjectText() {
+      state.projectText = document.getElementById("projectTextarea").value;
+      saveState();
+    }
+
+    function checkFinalProject() {
+      const text = document.getElementById("projectTextarea").value.trim();
+      state.projectText = text;
+
+      const lines = text.split(/\n+/).map(l => l.trim()).filter(l => l.length > 3);
+      const lower = text.toLowerCase();
+
+      const choreVerbs = ["sweep", "mop", "wash", "make", "clean", "take out", "water", "iron", "feed", "set", "cook"];
+      const foundChores = [...new Set(choreVerbs.filter(v => new RegExp(`\\b${v}\\b`, "i").test(lower)))];
+
+      const hasPlease = /\bplease\b/i.test(lower);
+      const hasDont = /\b(don't|do not)\b/i.test(lower);
+      const hasFiveSentences = lines.length >= 5;
+      const hasFiveChores = foundChores.length >= 5;
+
+      const allOk = hasFiveSentences && hasFiveChores && hasPlease && hasDont;
+      state.projectPassed = allOk;
+      state.projectNote = allOk
+        ? `Lengkap (${lines.length} kalimat, ${foundChores.length} kosakata)`
+        : `Belum lengkap (${lines.length}/5 kalimat, ${foundChores.length}/5 kosakata)`;
+      saveState();
+
+      const report = document.getElementById("projectReport");
+      report.style.display = "block";
+      report.innerHTML = `
+        <h4>${allOk ? "🎉 Excellent! Final Project kamu memenuhi semua kriteria!" : "📝 Hasil Pengecekan Kalimat (Lengkapi yang masih bertanda ❌):"}</h4>
+        <p style="margin-top: 8px;">${hasFiveSentences ? "✅" : "❌"} Minimal 5 kalimat instruksi: <strong>${lines.length} kalimat</strong></p>
+        <p>${hasFiveChores ? "✅" : "❌"} Minimal 5 kosakata house chores: <strong>${foundChores.length} kata kerja</strong> (${foundChores.join(", ") || "-"})</p>
+        <p>${hasPlease ? "✅" : "❌"} Menggunakan kata sopan <strong>"Please"</strong>: ${hasPlease ? "Sudah ada" : "Belum ditemukan"}</p>
+        <p>${hasDont ? "✅" : "❌"} Menggunakan kalimat larangan <strong>"Don't"</strong>: ${hasDont ? "Sudah ada" : "Belum ditemukan"}</p>
+      `;
+    }
+
+    function speakProjectText() {
+      const text = document.getElementById("projectTextarea").value.trim();
+      if (!text) {
+        notify("⚠️ Tulis 5 kalimat terlebih dahulu!");
+        return;
+      }
+      speak(text);
+    }
+
+    function copyMyWork() {
+      const text = document.getElementById("projectTextarea").value.trim();
+      if (!text) {
+        notify("⚠️ Belum ada tulisan untuk disalin!");
+        return;
+      }
+      navigator.clipboard.writeText(text).then(() => {
+        notify("📋 Hasil tulisan berhasil disalin ke clipboard!");
+      });
+    }
+
+    function downloadMyWork() {
+      const text = document.getElementById("projectTextarea").value.trim();
+      if (!text) {
+        notify("⚠️ Tulis kalimat instruksi terlebih dahulu sebelum mengunduh!");
+        return;
+      }
+      const studentName = state.name || "Peserta_Didik";
+      const studentClass = state.studentClass || "Kelas_7";
+      const htmlDoc = `
+        <html xmlns:o='urn:schemas-microsoft-com:office:office' xmlns:w='urn:schemas-microsoft-com:office:word' xmlns='http://www.w3.org/TR/REC-html40'>
+        <head><meta charset='utf-8'><title>House Chores Final Project</title></head>
+        <body style="font-family: Arial, sans-serif; line-height: 1.6;">
+          <h2>FINAL PROJECT: MY HOUSE CHORES INSTRUCTIONS</h2>
+          <p><strong>Nama:</strong> ${studentName}<br>
+          <strong>Kelas:</strong> ${studentClass}<br>
+          <strong>Tanggal:</strong> ${new Date().toLocaleDateString("id-ID")}</p>
+          <hr>
+          <h3>Five Simple Instructions About House Chores:</h3>
+          <p>${text.replace(/\n/g, "<br>")}</p>
+        </body>
+        </html>
+      `;
+      const blob = new Blob(['\ufeff', htmlDoc], { type: 'application/msword' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = `House_Chores_${studentName.replace(/\s+/g, "_")}.doc`;
+      a.click();
+      URL.revokeObjectURL(url);
+      notify("📥 File dokumen berhasil diunduh!");
+    }
+
+    // =========================================================================
+    // H. LEARNING RESULT & GOOGLE WORKSPACE INTEGRATION
+    // =========================================================================
+    function refreshResultPage() {
+      document.getElementById("outName").textContent = state.name || "(Belum diisi di Home)";
+      document.getElementById("outClass").textContent = state.studentClass || "(Belum dipilih)";
+      document.getElementById("outDate").textContent = new Date().toLocaleDateString("id-ID", {
+        weekday: "long", year: "numeric", month: "long", day: "numeric"
+      });
+
+      document.getElementById("outQuizScore").textContent = `${state.quizScore} / 100`;
+      document.getElementById("outQuizDetail").textContent = `Benar: ${state.quizCorrect} | Salah: ${state.quizWrong}`;
+
+      const totalItems = 6 + 6 + 5;
+      const doneItems = state.matchScore + state.blanksScore + state.arrangeScore;
+      const pct = Math.round((doneItems / totalItems) * 100);
+      document.getElementById("outPracticeTotal").textContent = `${pct}%`;
+      document.getElementById("outPracticeDetail").textContent = `Match: ${state.matchScore}/6 | Blanks: ${state.blanksScore}/6 | Arrange: ${state.arrangeScore}/5`;
+
+      document.getElementById("outProjectStatus").textContent = state.projectPassed ? "Selesai & Lengkap ✅" : "Perlu Dicek/Dilengkapi";
+      document.getElementById("outProjectNote").textContent = state.projectNote;
+      document.getElementById("outProjectPreview").textContent = state.projectText || "(Belum ada kalimat yang ditulis)";
+    }
+
+    function handleWorkspaceLink(e, type) {
+      const targetUrl = type === "sheet" ? GOOGLE_SPREADSHEET_URL : GOOGLE_DOCS_WORKSHEET_URL;
+      if (!targetUrl || targetUrl.startsWith("MASUKKAN_URL")) {
+        e.preventDefault();
+        notify(`⚠️ URL Google ${type === "sheet" ? "Spreadsheet" : "Docs Worksheet"} belum diisi oleh guru.`);
+        return false;
+      }
+      e.currentTarget.href = targetUrl;
+      return true;
+    }
+
+    async function submitResultToGoogleSheets() {
+      const statusEl = document.getElementById("gsStatusText");
+      const btn = document.getElementById("btnSubmitResult");
+
+      if (!state.name || !state.studentClass) {
+        notify("⚠️ Isi Nama dan Kelas di halaman Home terlebih dahulu!");
+        goPage("home");
+        return;
+      }
+
+      if (!GOOGLE_SCRIPT_URL || GOOGLE_SCRIPT_URL.startsWith("MASUKKAN_URL")) {
+        statusEl.style.color = "var(--danger)";
+        statusEl.textContent = "⚠️ Konfigurasi GOOGLE_SCRIPT_URL belum diatur. Silakan ikuti panduan integrasi Google Apps Script.";
+        return;
+      }
+
+      const payload = {
+        nama: state.name,
+        kelas: state.studentClass,
+        tanggal: new Date().toLocaleString("id-ID"),
+        nilai_kuis: state.quizScore,
+        hasil_latihan: `Matching: ${state.matchScore}/6, Fill Blanks: ${state.blanksScore}/6, Arrange: ${state.arrangeScore}/5`,
+        lima_kalimat_instruksi: state.projectText || "-"
+      };
+
+      btn.disabled = true;
+      btn.textContent = "⏳ Mengirim hasil...";
+      statusEl.style.color = "var(--primary-dark)";
+      statusEl.textContent = "Menghubungkan ke Google Sheets...";
+
+      try {
+        await fetch(GOOGLE_SCRIPT_URL, {
+          method: "POST",
+          mode: "no-cors",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(payload)
+        });
+
+        statusEl.style.color = "var(--success)";
+        statusEl.textContent = "✅ Permintaan pengiriman selesai! Buka Google Spreadsheet untuk memastikan data nilai telah masuk.";
+        notify("✅ Hasil belajar berhasil dikirim!");
+      } catch (err) {
+        statusEl.style.color = "var(--danger)";
+        statusEl.textContent = "❌ Terjadi gangguan jaringan saat mengirim data ke Google Sheets.";
+      } finally {
+        btn.disabled = false;
+        btn.textContent = "📤 Submit My Result";
+      }
+    }
+  </script>
+</body>
+</html>
